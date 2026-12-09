@@ -210,7 +210,7 @@ nav a:hover {
     gap: 10px;
     transition: all 0.5s;
 }
-.conte-imagenes li:not([class*="_on"]) .animar-slide {
+.conte-imagenes li:not([class*="_on"]) .animar {
     opacity: 0;
     animation-name: none !important;
 }
@@ -554,8 +554,6 @@ nav a:hover {
     top: 42%;
     width: 100%;
 }
-
-/*Ejemplo de css de galeria */
 .conte_gal {
     display: flex;
     flex-direction: column;
@@ -1032,7 +1030,6 @@ nav a:hover {
     align-items: flex-start;
     column-gap: 25px;
 }
-
 .location i, .call i, .mail i {
     font-size: 44px;
     color: #2d0b2d;
