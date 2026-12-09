@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <meta name="description" content="Descripcion del sitio web" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="media.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="responsiveslides.min.js"></script>
+  <script>
+      $(function () {
+      $("#slider4").responsiveSlides({
+        auto: true,             
+        pager: false,           
+        nav: true,              
+        speed: 500,             
+        timeout: 6000,         
+        namespace: "callbacks"  
+      });
+    });
+  </script>
+</head>
+
+<body>
+    <a id="subir" class="boton-subir" href="">TOP</a>
+    <header class="verde">
+        <div class="header1 ancho">
+            <div class="contactos">
+                <div class="gps">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="blanco">California, TX 70240</p>
+                </div>
+                <div class="sobre">
+                    <i class="fa-solid fa-envelope-open"></i>
+                    <p class="blanco">info@gmail.com</p>
+                </div>
+            </div>
+            <div class="redes">
+                <i class="fa-brands fa-facebook-f blanco"></i>
+                <i class="fa-brands fa-twitter blanco"></i>
+                <i class="fa-brands fa-pinterest-p blanco"></i>
+                <i class="fa-brands fa-linkedin-in blanco"></i>
+            </div>
+        </div>
+        <div class="header2">
+            <div class="lg-nv ancho">
+                <figure><img class="img" src="imgproyecto/logo.png" alt=""></figure>
+                <nav id="cajamenu">
+                    <a href="#home">HOME</a>
+                    <a href="#us">ABOUT US</a>
+                    <a href="#services">SERVICES</a>
+                    <a href="#work">WORK</a>
+                    <a href="#questions">QUESTIONS</a>
+                    <a href="#contact">CONTACT</a>
+                </nav>
+                <div class="menu-barras" id="iconomenu"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+    <section>   <!-- Seccion de los responsive slide -->
+    <div id="home" class="conte-responsiveslides">
+        <ul class="conte-imagenes" id="slider4">
+            <li> <!--Slider 1-->
+                <img src="imgproyecto/slider-1.png" alt="">
+                <div class="filtro-gris"></div>
+                <div class="textos">
+                    <p1 class="blanco animar-slide animate__animated animate__fadeInDownBig" data-wow-duration="1.4s">Painting Service Agency</p1>
+                    <br>
+                    <p2 class="blanco animar-slide animate__animated animate__fadeInRightBig" data-wow-duration="1.1s" data-wow-delay="0.5s">Being Us To Made Your Dream Painting.</p2>
+                    <br>
+                    <a class="verde blanco animar-slide animate__animated animate__fadeInUpBig" data-wow-duration="1.4s" href="">VIEW PROJECTS <i class="fa-solid fa-caret-right"></i></a>
+                </div>
+            </li>
+            <li> <!--Slider 2-->
+                <img src="imgproyecto/slider-2.png" alt="">
+                <div class="filtro-gris"></div>
+                <div class="textos">
+                    <p1 class="blanco animar-slide animate__animated animate__fadeInDownBig" data-wow-duration="1.4s">Explore About Painting Services Sucess History!</p1>
+                    <br>
+                    <p2 class="blanco animar-slide animate__animated animate__fadeInLeftBig" data-wow-duration="1.1s" data-wow-delay="0.5s">Wound use found hoped. Of distrusts immediate enjoyment curiosity do. Marianne numerous saw thoughts the humoured.</p2>
+                    <br>
+                    <a class="verde blanco animar-slide animate__animated animate__fadeInUpBig" data-wow-duration="1.4s" href="">VIEW PROJECTS <i class="fa-solid fa-caret-right"></i></a>
+                </div>
+            </li>
+        </ul>
+    </div>  
+    </section>   <!-- Seccion de contenedores simples -->
+    <section class="conte_3img">
+        <div class="contenedor_3 ancho">
+            <div class="tipo_pintura">
+                <figure><img src="imgproyecto/brocha.png" alt=""></figure>
+                <h3>Residential painting</h3>
+                <p>Wisdow view and valley answer. Contented it so is discourse recommend</p>
+            </div>
+            <div class="tipo_pintura">
+                <figure><img src="imgproyecto/colores.png" alt=""></figure>
+                <h3>Commercial painting</h3>
+                <p>Wisdow view and valley answer. Contented it so is discourse recommend</p>
+            </div>
+            <div class="tipo_pintura">
+                <figure><img src="imgproyecto/paleta.png" alt=""></figure>
+                <h3>Residential painting</h3>
+                <p>Wisdow view and valley answer. Contented it so is discourse recommend</p>
+            </div>
+        </div>
+    </section>
+    <br><br><br>
+    <section id="us" class="conte_solucion ancho">  <!-- Contenedores normales-->
+        <div class="mitad1">
+            <h2>Better Painting Solution Company</h2>
+            <p>Tired of being alone</p>
+            <p>I want to talk about to things that are quite important to me. There are love and 
+               one my personal inadequacies. The thing is that I’m quite fond of love, I think 
+               that it’s a pretty all right deal. However, I’m going to have to admit that my 
+               emotional baggage has built up walls that not even a shock and awe campaign could 
+               bring down. But I do love. And in fact I even love unconditionally. I have a truck. It’s kind of a small truck, but I’m comfortable with myself so that’s okay. I think that I love it. I had a friend about a year ago ask me if I could have any car in the world what would I have. And aside from pointing out that my friend and I have clearly ran out of things to discuss and should probably go our separate ways, my answer told me that I love my truck (obviously I said I would keep my truck).
+            </p>
+            <a href="">READ MORE</a>
+        </div>
+        <div class="mitad2">
+            <figure class="fondo_oxido"><img src="imgproyecto/oxido.jpg" alt=""></figure>
+            <figure class="pintor"><img src="imgproyecto/pintor.png" alt=""></figure>
+            <figure class="circulo"><img src="imgproyecto/pintor2.png" alt=""></figure>
+        </div>
+    </section>
+    <br><br>  <!-- comienza seccion del carrusel -->
+    <div id="services" class="gris">
+    <h3>WE HELP YOU FOR MADE</h3>
+    <h2>Your Dream Painting</h2>
+    <div class="lineas">
+        <div class="lin1"></div>
+        <div class="lin2"></div>
+    </div>
+    <br>
+    <section id="carousel" class="ancho">
+    <div id="slide-container">
+      <article class="slide" data-slideIndex="0">
+        <img src="imgproyecto/trabajador1.jpg" alt="">
+        <h2>House Painting</h2>
+        <p>Direct enough off others say eldest may exeter she. Possible all ignorant 
+           supplied get setting marriage recurrent.</p>
+        <div class="conte_inferior">
+            <p>01</p>
+            <div class="read">
+                <a href="#">READ MORE</a>
+                <div></div>
+            </div>
+        </div>
+      </article>
+      <article class="slide" data-slideIndex="1">
+        <img src="imgproyecto/trabajador2.jpg" alt="">
+        <h2>Office Painting</h2>
+        <p>Direct enough off others say eldest may exeter she. Possible all ignorant 
+           supplied get setting marriage recurrent.</p>
+        <div class="conte_inferior">
+            <p>02</p>
+            <div class="read">
+                <a href="#">READ MORE</a>
+                <div></div>
+            </div>
+        </div>
+      </article>
+      <article class="slide" data-slideIndex="2">
+        <img src="imgproyecto/trabajador3.jpg" alt="">
+        <h2>Interior Painting</h2>
+        <p>Direct enough off others say eldest may exeter she. Possible all ignorant 
+           supplied get setting marriage recurrent.</p>
+        <div class="conte_inferior">
+            <p>03</p>
+            <div class="read">
+                <a href="#">READ MORE</a>
+                <div></div>
+            </div>
+        </div>
+      </article>
+      <article class="slide" data-slideIndex="3">
+        <img src="imgproyecto/trabajador4.jpg" alt="">
+        <h2>Exterior Painting</h2>
+        <p>Direct enough off others say eldest may exeter she. Possible all ignorant 
+           supplied get setting marriage recurrent.</p>
+        <div class="conte_inferior">
+            <p>04</p>
+            <div class="read">
+                <a href="#">READ MORE</a>
+                <div></div>
+            </div>
+        </div>
+      </article>
+      <article class="slide" data-slideIndex="4">
+        <img src="imgproyecto/trabajador5.jpg" alt="">
+        <h2>Paint Master</h2>
+        <p>Direct enough off others say eldest may exeter she. Possible all ignorant 
+           supplied get setting marriage recurrent.</p>
+        <div class="conte_inferior">
+            <p>05</p>
+            <div class="read">
+                <a href="#">READ MORE</a>
+                <div></div>
+            </div>
+        </div>
+      </article>
+    </div>
+    <div class="contenedor_flechas">
+      <a href="#" id="back-button" class="arrow back">
+        <i class="fa-solid fa-chevron-left"></i>
+      </a>
+      <a href="#" id="forward-button" class="arrow forward">
+        <i class="fa-solid fa-chevron-right"></i>
+      </a>
+    </div>
+    <div class="slide-indicators">
+      <div class="slide-indicator active"></div>
+      <div class="slide-indicator"></div>
+      <div class="slide-indicator slide-indicator2"></div>
+      <div class="slide-indicator slide-indicator2"></div>
+      <div class="slide-indicator slide-indicator2"></div>
+    </div>
+  </section>
+  </div>
+  <section id="work" class="conte_gal ancho">
+    <br><br><br>
+    <h3>PROFESSIONAL PAINTING</h3>   <!-- Aqui comienza la seccion de la galeria -->
+    <h2>We Help Your For Made Your Dream Painting</h2>
+    <div class="lineas">
+        <div class="lin1"></div>
+        <div class="lin2"></div>
+    </div>
+    <br>
+    <div class="imagenes-gal">
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria1.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria1.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria2.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria2.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria3.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria3.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria4.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria4.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria5.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria5.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria6.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria6.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria7.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria7.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria8.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria8.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria9.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria9.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>    
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria10.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria10.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria11.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria11.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+                <div>
+                    <figure class="marco">
+                        <img src="imgproyecto/Galeria12.jpg" alt="Foto 1">
+                        <i data-fancybox="gallery" data-src="imgproyecto/Galeria12.jpg" class="fa-solid fa-circle-plus"></i>
+                    </figure>    
+                    <h3>Color Painting Services</h3>
+                    <p>PAINTING OUTSIDE</p>
+                </div>
+            </div> 
+  </section>
+  <br>
+  <section class="our_services"> <!-- Aqui comienza la seccion con el modal y el video -->
+    <figure><img class="img" src="imgproyecto/Casco.png" alt=""></figure>
+    <div>
+        <h3>Explore About Painting Services</h3>
+        <h2>Meet Big And Beautiful Love Here!</h2>
+        <p1><i class="fa-solid fa-circle-check"></i>  Commercial Painting Services</p1>
+        <p2>Get open game him what hour more part. 
+            Adapted as smiling of females oh me journey exposed concern.</p2>
+        <p1><i class="fa-solid fa-circle-check"></i>  Industrial Painting Services.</p1>
+        <p2>Get open game him what hour more part. 
+            Adapted as smiling of females oh me journey exposed concern.</p2>
+        <p1><i class="fa-solid fa-circle-check"></i>  Residencial Painting Services</p1>
+        <p2>Get open game him what hour more part. 
+            Adapted as smiling of females oh me journey exposed concern.</p2>
+        <a class="verde" id="boton_modal" href="#">EXPLORE OUR SERVICES</a>
+    </div>
+  </section>
+  <section id="modal" class="fondomodal"> <!-- Aqui inicia el modal -->
+    <div class="contenidomodal">
+      <div class="alineacion_cerrar">
+        <i id="cerrar_modal" class="cerrarmodal fas fa-times-circle"></i>
+      </div>
+      <article class="check">
+        <h2>CHECK OUR SERVICES</h2>
+        <br>
+        <iframe width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/z4zxYz7M47Q?si=hA8nzA-vUxvaigFm" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen></iframe>
+      </article>
+    </div>
+  </section>
+  <section class="parallax">
+    <div class="members">
+        <div class="numero">28<span class="black">K</span></div>
+        <p1>Total members</p1>
+        <p2>1600</p2>
+    </div>
+    <div class="diagonal"></div>
+    <div class="members">
+        <div class="numero">27<span class="black">+</span></div>
+        <p1>750</p1>
+        <p2>Online members</p2>
+    </div>
+    <div class="diagonal"></div>
+    <div class="members">
+        <div class="numero">54<span class="black">K</span></div>
+        <p1>380</p1>
+        <p2>Men online</p2>
+    </div>
+  </section> 
+  <br><br><br>   <!-- Aqui empiezan los acordeones -->
+  <section id="questions" class="acordeones ancho">
+    <div class="conte-izquierdo">
+        <div class="acordeon_contenedor">
+            <div class="acordeon_titulo">
+                <div class="flech-titu">
+                    <div>01</div>
+                    <h3>What is the Decent Work Check Survey?</h3>
+                </div>
+                <div class="flecha_derecha"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+                <article class="acordeon_contenido">
+                    <p>General windows effects not are drawing man garrets. Common indeed garden 
+                       you his ladies out yet. Preference imprudence contrasted to remarkably 
+                       in on. Taken now you him trees tears any. Her object giving end sister 
+                       except oppose.</p>
+                    <br>
+                </article>
+        </div>
+     <!---->
+     <br>
+     <div class="acordeon_contenedor">
+        <div class="acordeon_titulo">
+            <div class="flech-titu">
+                <div>02</div>
+                <h3>What are the Factory Pages?</h3>
+            </div>
+            <div class="flecha_derecha"><i class="fa-solid fa-chevron-right"></i></div>
+        </div>
+            <article class="acordeon_contenido">
+                <p>General windows effects not are drawing man garrets. Common indeed garden 
+                   you his ladies out yet. Preference imprudence contrasted to remarkably 
+                   in on. Taken now you him trees tears any. Her object giving end sister 
+                   except oppose.</p>
+                <br>
+            </article>
+     </div>
+     <!---->
+     <br>
+    <div class="acordeon_contenedor">
+    <div class="acordeon_titulo">
+        <div class="flech-titu">
+                    <div>03</div>
+                    <h3>Can I participate in the Survey?</h3>
+                </div>
+                <div class="flecha_derecha"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+                <article class="acordeon_contenido">
+                    <p>General windows effects not are drawing man garrets. Common indeed garden 
+                       you his ladies out yet. Preference imprudence contrasted to remarkably 
+                       in on. Taken now you him trees tears any. Her object giving end sister 
+                       except oppose.</p>
+                    <br>
+                </article>
+    </div>
+    </div>
+    <div class="espacio-blanco"></div>
+    <figure><img src="imgproyecto/FotoAcordeones.png" alt=""></figure>  
+  </section>
+  <br><br><br><br>  <!-- Inicio de la seccion del formulario -->
+  <section id="contact" class="formulario ancho">
+    <figure><img src="imgproyecto/pintora.png" alt=""></figure>
+    <div class="form1 verde">
+        <div class="location">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <div>
+                <h4>Location</h4>
+                <p>22 Baker Street, London, United Kingdom, W1U 3BW</p>
+            </div>
+        </div>
+        <div class="Lineaa"></div>
+        <div class="call">
+            <i class="fa-solid fa-phone-flip"></i>
+            <div>
+                <h4>Make A Call</h4>
+                <div class="numeroo"><p>+44-20-7328-4499</p></div>
+                <div class="numeroo"><p>+99-34-8878-9989</p></div>
+            </div>
+        </div>
+        <div class="Lineaa"></div>
+        <div class="mail">
+            <i class="fa-solid fa-envelope-open"></i>
+            <div>
+                <h4>Send a Mail</h4>
+                <div class="numeroo"><p>info@yourdomain.com</p></div>
+                <div class="numeroo"><p>admin@yourdomain.com</p></div>
+            </div>
+        </div>
+    </div>
+    <div class="form2">
+        <div class="conte-form">
+            <br>
+            <h1>Need Any Helps For Dream Painting</h1>
+            <br><br>
+            <div class="campos-formulario">
+                <div class="campo1">
+                    <input type="text" id="campo_nombre" placeholder="Name*">
+                    <span class="error-campo"></span>
+                </div>
+                <div class="campo2">
+                    <input type="email" id="campo_email" placeholder="Email*">
+                    <span class="error-campo"></span>
+                </div>
+                <div class="campo3">
+                    <input type="tel" maxlength="10" id="campo_telefono" placeholder="Phone*">
+                    <span class="error-campo"></span>
+                </div>
+                <div class="campo4">
+                    <textarea id="modal_mensaje" rows="5" placeholder="Tell Us About Project*"></textarea>
+                    <span class="error-campo"></span>
+                </div>
+            </div>
+            <br>
+            <div class="boton-n">SEND MESSAGE <i class="fa-solid fa-paper-plane"></i></div>
+            <div id="respuesta_form" class="respuesta-form"></div>
+        </div>
+    </div>
+  </section>
+  <br><br>
+  <footer> <!-- Inicio del footer -->
+    <section class="footer-superior verde">
+        <div class="conte-interior ancho">
+            <div class="contact_us">
+                <h3>Contact Us</h3>
+                <p class="direccion">5919 Trussville Crossings Pkwy,<br>Birmingham AL 35235</p>
+                <div class="datos">
+                    <div class="icono-footer"><i class="fa-solid fa-location-dot"></i></div>
+                    <p>California, TX 70240</p>
+                </div>
+                <div class="datos">
+                    <div class="icono-footer"><i class="fa-solid fa-envelope"></i></div>
+                    <p>Info@gmail.com</p>
+                </div> 
+            </div>
+            <div class="servicees">
+                <h3>Services</h3>
+                <div class="lista">
+                    <p><i class="fa-solid fa-caret-right"></i> About</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Home</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Work</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Profile</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Client</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Testimonials</p>
+                </div>
+            </div>
+            <div class="useful_links">
+                <h3>Useful Links</h3>
+                <div class="lista">
+                    <p><i class="fa-solid fa-caret-right"></i> Latest News</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Careers</p>
+                    <p><i class="fa-solid fa-caret-right"></i> General Inquiries</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Case Studies</p>
+                    <p><i class="fa-solid fa-caret-right"></i> Contact Us</p>
+                </div>
+            </div>
+            <div class="opening_hours">
+                <h3>Opening Hours</h3>
+                <div class="horario">
+                    <p>Sat - Sun :</p>
+                    <p>8.00 - 14.30</p>
+                </div>
+                <div class="horario">
+                    <p>Monday :</p>
+                    <p>11.00 - 16.00</p>
+                </div>
+                <div class="horario">
+                    <p>Wed - Thu :</p>
+                    <p>7.00 - 15.30</p>
+                </div>
+                <div class="horario sin-borde">
+                    <p>Friday :</p><div class="cerrado">Closed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer-inferior">
+        <div class="conte-inferior ancho">
+            <div class="copy">© Copyright 2026. All Rights Reserved by <strong>Rocky Painting</strong></div>
+            <div class="terms">
+                <p>Terms of user</p>
+                <p>License</p>
+                <p>Support</p>
+            </div>
+        </div>
+    </section>
+  </footer>
+
+
+  <!-- Funciones JS del formulario -->
+  <script>
+  $(function () {
+    var enviando = false;
+    var $boton = $(".boton-n");
+    var $respuesta = $("#respuesta_form");
+    var textoOriginalBoton = $boton.html();
+    function marcarError($campo, mensaje) {
+      $campo.addClass("input-error");
+      $campo.next(".error-campo").text(mensaje);
+    }
+    function limpiarError($campo) {
+      $campo.removeClass("input-error");
+      $campo.next(".error-campo").text("");
+    }
+ 
+    $("#campo_telefono").on("input", function () {
+      this.value = this.value.replace(/[^0-9]/g, "");
+    });
+
+    $(".campos-formulario input, .campos-formulario textarea").on("input", function () {
+      limpiarError($(this));
+      $respuesta.fadeOut(200);
+    });
+   
+    $(".campos-formulario input").on("keydown", function (e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        $boton.click();
+      }
+    });
+    
+    $boton.on("click", function () {
+      if (enviando) return;
+      var valido = true;
+     
+      var $nombre = $("#campo_nombre");
+      var nombre = $nombre.val().trim();
+      if (nombre === "") {
+        marcarError($nombre, "Please, insert your name");
+        valido = false;
+      } else if (nombre.length < 3) {
+        marcarError($nombre, "The name must have at least 3 characters.");
+        valido = false;
+      } else {
+        limpiarError($nombre);
+      }
+
+      var $email = $("#campo_email");
+      var email = $email.val().trim();
+      var regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (email === "") {
+        marcarError($email, "Please, insert your email");
+        valido = false;
+      } else if (!regexEmail.test(email)) {
+        marcarError($email, "Please, insert a valid email");
+        valido = false;
+      } else {
+        limpiarError($email);
+      }
+
+      var $telefono = $("#campo_telefono");
+      var telefono = $telefono.val().trim();
+      if (telefono === "") {
+        marcarError($telefono, "Please, insert your phone");
+        valido = false;
+      } else if (telefono.length !== 10) {
+        marcarError($telefono, "The phone number must have 10 digits.");
+        valido = false;
+      } else {
+        limpiarError($telefono);
+      }
+
+      var $mensaje = $("#modal_mensaje");
+      var mensaje = $mensaje.val().trim();
+      if (mensaje === "") {
+        marcarError($mensaje, "Tell us about your project.");
+        valido = false;
+      } else if (mensaje.length < 10) {
+        marcarError($mensaje, "The message must have at least 10 characters.");
+        valido = false;
+      } else {
+        limpiarError($mensaje);
+      }
+  
+      if (!valido) {
+        $respuesta
+          .removeClass("exito")
+          .addClass("aviso")
+          .html('<i class="fa-solid fa-circle-exclamation"></i> Please check the fields marked in red.')
+          .fadeIn(200);
+        $(".campos-formulario .input-error").first().focus();
+        return;
+      }
+     
+      enviando = true;
+      $respuesta.hide();
+      $boton
+        .addClass("enviando")
+        .html('SENDING... <i class="fa-solid fa-spinner fa-spin"></i>');
+      setTimeout(function () {
+        enviando = false;
+        $boton.removeClass("enviando").html(textoOriginalBoton);
+        
+        $(".campos-formulario input, .campos-formulario textarea").val("");
+
+        $respuesta
+          .removeClass("aviso")
+          .addClass("exito")
+          .html('<i class="fa-solid fa-circle-check"></i> Thanks, your message was sent succesfully')
+          .fadeIn(300);
+      }, 1200);
+    });
+  });
+</script>
+
+  <!-- FUNCIONES JAVASCRIPT PARA MODAL -->
+  <script>
+    $("#boton_modal").click(function (e) {
+        e.preventDefault();
+      $("#modal").addClass("mostrar");
+    })
+    $("#cerrar_modal").click(function () {
+      $("#modal").removeClass("mostrar");
+    })
+    // por tiempo 5 segundos
+    /*function tiempo() {
+      $("#modal").addClass("mostrar");
+    }
+    setTimeout(tiempo, 5000); */
+
+    // click por fuera
+    window.onclick = function (event) {
+      if (event.target == modal) {
+        $("#modal").removeClass("mostrar");
+      }
+    };
+    // click tecla ESC
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        $("#modal").removeClass("mostrar");
+      }
+    });
+    // scroll mas de 600px
+    /*function onScroll() {
+      const scrollTop = window.scrollY;
+
+      if (scrollTop > 600) {
+        $("#modal").addClass("mostrar");
+      }
+    }
+    window.addEventListener('scroll', onScroll); */
+  </script>
+
+    <!-- JS del carrusel -->
+    <script src="carousel.js"></script>
+    <!--Galeria con Fancybox-->
+    <script>
+        Fancybox.bind('[data-fancybox="gallery"]', {});
+    </script>
+    <!--JQ para el acordeon--> 
+    <script>
+        $(".acordeon_titulo").click(function () {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+            t.toggleClass("activo");
+        });
+    </script>
+    <!--JQ del boton subir-->
+    <script>
+        $(document).ready(function () {
+            $("#subir").click(function (e) {
+                e.preventDefault(); 
+                $("html, body").animate({
+                    scrollTop: 0
+                }, 600); 
+            });
+        });
+    </script>
+    <!--JQ para el menu hamburguesa-->
+    <script>
+        $("#iconomenu").click(function() {
+            $("#cajamenu").slideToggle(); 
+        });
+    </script>
+</body>
+</html>
